@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T15:29:02Z",
- "count": 6,
+ "generated_at": "2026-12-05T15:58:54Z",
+ "count": 4,
  "jobs": [
   {
    "source": "rss",
@@ -9,14 +9,6 @@
    "location": "",
    "url": "https://reliefweb.int/job/4241405/research-officer-needs-analysis-working-group-south-sudan-based-juba",
    "posted": "2026-12-04"
-  },
-  {
-   "source": "rss",
-   "title": "Senior Communications Manager (Maternity cover)",
-   "company": "ReliefWeb Jobs",
-   "location": "",
-   "url": "https://reliefweb.int/job/4241248/senior-communications-manager-maternity-cover",
-   "posted": "2026-12-03"
   },
   {
    "source": "greenhouse",
@@ -41,14 +33,6 @@
    "location": "London, England, United Kingdom",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5183507007?gh_jid=5183507007",
    "posted": "2026-07-31"
-  },
-  {
-   "source": "lever",
-   "title": "Mobility Tax Analyst",
-   "company": "Palantir",
-   "location": "London, United Kingdom",
-   "url": "https://jobs.lever.co/palantir/d879b190-b6a1-41e1-9eca-bf94d36037e1",
-   "posted": "2022-04-07"
   }
  ]
 }
