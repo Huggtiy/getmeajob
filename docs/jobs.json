@@ -1,7 +1,15 @@
 {
- "generated_at": "2026-12-09T21:52:58Z",
+ "generated_at": "2026-12-10T23:38:38Z",
  "count": 3,
  "jobs": [
+  {
+   "source": "rss",
+   "title": "Nutrition Data Analyst",
+   "company": "ReliefWeb Jobs",
+   "location": "",
+   "url": "https://reliefweb.int/job/4242268/nutrition-data-analyst",
+   "posted": "2026-12-10"
+  },
   {
    "source": "greenhouse",
    "title": "Specialist Export Control / ITAR",
@@ -9,14 +17,6 @@
    "location": "Berlin; London, England, United Kingdom; Munich",
    "url": "https://helsing.ai/jobs/5040262101?gh_jid=5040262101",
    "posted": "2026-11-17"
-  },
-  {
-   "source": "greenhouse",
-   "title": "Simulation Architect – Defence & Combat Systems",
-   "company": "Helsing",
-   "location": "Munich - Berlin - London - Paris",
-   "url": "https://helsing.ai/jobs/5037050101?gh_jid=5037050101",
-   "posted": "2026-11-16"
   },
   {
    "source": "greenhouse",
