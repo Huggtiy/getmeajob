@@ -1,14 +1,22 @@
 {
- "generated_at": "2026-12-15T02:57:29Z",
+ "generated_at": "2026-12-16T02:41:57Z",
  "count": 3,
  "jobs": [
   {
+   "source": "greenhouse",
+   "title": "Director, European Communications",
+   "company": "Anduril Industries",
+   "location": "London, England, United Kingdom",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5327842007?gh_jid=5327842007",
+   "posted": "2026-12-15"
+  },
+  {
    "source": "rss",
-   "title": "Research on the Intersection of Climate Change, Conflict and Hunger in Africa through a Gender Lens",
+   "title": "Internal Communications Advisor",
    "company": "ReliefWeb Jobs",
    "location": "",
-   "url": "https://reliefweb.int/job/4242606/research-intersection-climate-change-conflict-and-hunger-africa-through-gender-lens",
-   "posted": "2026-12-14"
+   "url": "https://reliefweb.int/job/4242839/internal-communications-advisor",
+   "posted": "2026-12-15"
   },
   {
    "source": "greenhouse",
@@ -17,14 +25,6 @@
    "location": "Berlin; London, England, United Kingdom; Munich",
    "url": "https://helsing.ai/jobs/5040262101?gh_jid=5040262101",
    "posted": "2026-11-17"
-  },
-  {
-   "source": "greenhouse",
-   "title": "Head of Aftermarket Strategy & Offering Management, Europe",
-   "company": "Anduril Industries",
-   "location": "London, England, United Kingdom",
-   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5183507007?gh_jid=5183507007",
-   "posted": "2026-07-31"
   }
  ]
 }
