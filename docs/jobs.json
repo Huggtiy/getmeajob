@@ -1,7 +1,23 @@
 {
- "generated_at": "2026-12-19T12:51:16Z",
- "count": 3,
+ "generated_at": "2026-12-20T12:56:32Z",
+ "count": 5,
  "jobs": [
+  {
+   "source": "rss",
+   "title": "Senior Communications Manager",
+   "company": "ReliefWeb Jobs",
+   "location": "",
+   "url": "https://reliefweb.int/job/4243537/senior-communications-manager",
+   "posted": "2026-12-18"
+  },
+  {
+   "source": "rss",
+   "title": "Advocacy and Communications Manager",
+   "company": "ReliefWeb Jobs",
+   "location": "",
+   "url": "https://reliefweb.int/job/4243538/advocacy-and-communications-manager",
+   "posted": "2026-12-18"
+  },
   {
    "source": "greenhouse",
    "title": "Director, Government Affairs",
